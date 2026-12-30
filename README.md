@@ -31,6 +31,7 @@ A navy capital **A** crossed by a rising gold swoosh, with the **Asperlos** word
 | `asperlos-logo-icon-source.png` | Square 1254×1254 icon master used to generate the favicons. |
 | `favicon.ico`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` | Website and app icons generated from the mark. |
 | `asperlos-social-preview.webp` | 1200×630 link preview image. |
+| `asperlos-avatar.png` | 1024×1024 square avatar for GitHub and social profiles, mark on white. |
 
 The vector files were traced from the supplied raster master. The original 840 KB upload is preserved as `asperlos-logo-original.png`.
 
